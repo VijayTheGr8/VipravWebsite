@@ -636,6 +636,12 @@ h2 {
   .inquiry-inner { padding: 22px 16px; }
 }
 
+@media (max-height: 680px) and (max-width: 900px) {
+  .inquiry-form, .identity { gap: 9px; }
+  .inquiry-form textarea { height: 80px; }
+  .inquiry-form button { padding: 12px; }
+}
+
 .contact {
   background: #f0ddd2;
 }

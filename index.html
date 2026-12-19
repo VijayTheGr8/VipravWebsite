@@ -138,7 +138,7 @@
         </div>
       </section>
 
-      <section class="inquiry section-pad" id="contact" aria-labelledby="inquiry-title">
+      <section class="inquiry section-pad" aria-labelledby="inquiry-title">
         <div class="shell inquiry-inner">
           <div>
             <p class="eyebrow"><span></span> Contact Viprav</p>
@@ -150,7 +150,7 @@
               <li><strong>IT operations &amp; project planning</strong>Where does your team need support?</li>
             </ol>
           </div>
-          <form class="inquiry-form" action="https://formsubmit.co/vipravconsulting@gmail.com" method="post">
+          <form id="contact" class="inquiry-form" action="https://formsubmit.co/vipravconsulting@gmail.com" method="post">
             <input type="hidden" name="_subject" value="New inquiry from the Viprav website" />
             <div class="identity">
               <label>Name<input name="name" autocomplete="name" placeholder="Your name" required /></label>
@@ -195,5 +195,25 @@
         <span>&copy; 2026 Viprav Consulting Services</span>
       </div>
     </footer>
+    <script>
+      const form = document.getElementById("contact");
+      const card = form.closest(".inquiry-inner");
+
+      function updateContactOffset() {
+        // Center the whole card on desktop and the fields in the stacked layout.
+        const target = matchMedia("(max-width: 900px)").matches ? form : card;
+        const bounds = target.getBoundingClientRect();
+        const inset = form.getBoundingClientRect().top - bounds.top;
+        const space = Math.max(12, (window.innerHeight - bounds.height) / 2);
+        const padding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+        form.style.scrollMarginTop = (inset + space - padding) + "px";
+      }
+
+      updateContactOffset();
+      window.addEventListener("resize", updateContactOffset);
+      const observer = new ResizeObserver(updateContactOffset);
+      observer.observe(card);
+      observer.observe(form);
+    </script>
   </body>
 </html>
