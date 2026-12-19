@@ -28,7 +28,6 @@
         <nav class="desktop-nav" aria-label="Main navigation">
           <a href="#services">Services</a>
           <a href="#about">Our approach</a>
-          <a href="#team">People</a>
           <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">&#8599;</span></a>
         </nav>
         <details class="mobile-nav">
@@ -36,7 +35,6 @@
           <nav aria-label="Mobile navigation">
             <a href="#services">Services</a>
             <a href="#about">Our approach</a>
-            <a href="#team">People</a>
             <a href="#contact">Let's talk</a>
           </nav>
         </details>
@@ -140,25 +138,42 @@
         </div>
       </section>
 
-      <section class="team section-pad" id="team" aria-labelledby="team-title">
-        <div class="shell team-inner">
-          <div class="team-heading">
-            <p class="eyebrow"><span></span> The people behind the work</p>
-            <h2 id="team-title">A team that brings<br /><em>experience and care.</em></h2>
-            <p>Work directly with a team committed to making your technology goals achievable.</p>
+      <section class="inquiry section-pad" id="contact" aria-labelledby="inquiry-title">
+        <div class="shell inquiry-inner">
+          <div>
+            <p class="eyebrow"><span></span> Contact Viprav</p>
+            <h2 id="inquiry-title">Have a question about <em>integration or cloud migration?</em></h2>
+            <p>Tell us which systems you use and what you want to change. We’ll follow up by email.</p>
+            <ol class="topics">
+              <li><strong>Integration &amp; connectivity</strong>Which applications need to share data?</li>
+              <li><strong>Cloud migration</strong>What are you moving, and when?</li>
+              <li><strong>IT operations &amp; project planning</strong>Where does your team need support?</li>
+            </ol>
           </div>
-          <div class="team-list">
-            <article class="team-member"><div><h3>Sundar Patnaik</h3><p>Founder &amp; Principal Integration Consultant</p></div><a href="https://www.linkedin.com/in/sundar-patnaik-8012473" target="_blank" rel="noopener noreferrer" aria-label="Sundar Patnaik on LinkedIn">LinkedIn <span aria-hidden="true">&#8599;</span></a></article>
-            <article class="team-member"><div><h3>Sailata Patnaik</h3><p>Senior Integration Consultant</p></div><a href="https://www.linkedin.com/in/sailata-patnaik-632a0948" target="_blank" rel="noopener noreferrer" aria-label="Sailata Patnaik on LinkedIn">LinkedIn <span aria-hidden="true">&#8599;</span></a></article>
-            <article class="team-member"><div><h3>Vijay Patnaik</h3><p>Integration &amp; Cloud Developer</p></div><a href="https://www.linkedin.com/in/vijay-sai-patnaik-50795b151" target="_blank" rel="noopener noreferrer" aria-label="Vijay Patnaik on LinkedIn">LinkedIn <span aria-hidden="true">&#8599;</span></a></article>
-            <article class="team-member"><div><h3>Pranav Patnaik</h3><p>Integration Developer</p></div><a href="https://linkedin.com/in/pranavpatnaik" target="_blank" rel="noopener noreferrer" aria-label="Pranav Patnaik on LinkedIn">LinkedIn <span aria-hidden="true">&#8599;</span></a></article>
-            
-            
-          </div>
+          <form class="inquiry-form" action="https://formsubmit.co/vipravconsulting@gmail.com" method="post">
+            <input type="hidden" name="_subject" value="New inquiry from the Viprav website" />
+            <div class="identity">
+              <label>Name<input name="name" autocomplete="name" placeholder="Your name" required /></label>
+              <label>Company (optional)<input name="company" autocomplete="organization" placeholder="Your company" /></label>
+            </div>
+            <label>Email address<input type="email" name="email" autocomplete="email" placeholder="you@company.com" required /></label>
+            <label>Need help with
+              <select name="service" required>
+                <option value="">Select a topic</option>
+                <option>Integration &amp; connectivity</option>
+                <option>Cloud migration</option>
+                <option>IT operations &amp; project planning</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>Message<textarea name="message" rows="5" placeholder="Tell us about your project" required></textarea></label>
+            <button type="submit">Send message <span aria-hidden="true">↗</span></button>
+            <small>FormSubmit forwards your message to Viprav Consulting.</small>
+          </form>
         </div>
       </section>
 
-      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <section class="contact section-pad" aria-labelledby="contact-title">
         <div class="shell contact-inner">
           <div>
             <p class="eyebrow"><span></span> Start a conversation</p>
